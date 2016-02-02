@@ -8,5 +8,6 @@
 
 ## Acuerdos adoptados
 
-...
+* Acuerdo sobre el formato de la BBDD (HSQLDB)
+* Fijación de un día por semana , para repartir el trabajo.
 
