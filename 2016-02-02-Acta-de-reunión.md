@@ -2,9 +2,9 @@
 
 ## Lista de participantes
 
-Alejandro Rodríguez
-Carlos Lubián
-Alejandro Cabrales
+* Alejandro Rodríguez
+* Carlos Lubián
+* Alejandro Cabrales
 
 ## Acuerdos adoptados
 
